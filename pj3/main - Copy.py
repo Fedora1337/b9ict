@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-data=pd.DataFrame(pd.read_csv('data.csv'))
+data=pd.DataFrame(pd.read_csv('pj3/data.csv'))
 data.astype({'ID':'int64','Quận/Huyện':'object','Diện tích (m2)':'int64','Giá bán (tổng)':'int64','Loại hình nhà ở':'object','Giá bán/m2':'float64'})
 st.write('Bộ dữ liệu:')
 st.dataframe(data)
@@ -25,3 +25,4 @@ maxx=df_indexed.loc[(data.loc[data['Giá bán (tổng)'].idxmax()]), 'Quận/Huy
 st.write('Đặc điểm loại hình nhà có giá thành cao và thấp:')
 st.write('Giá thành cao: Biệt thự, Nhà phố')
 st.write('Giá thành thấp: Nhà cấp 4, Căn hộ chung cư')
+
