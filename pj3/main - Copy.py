@@ -17,12 +17,12 @@ st.write('Cao nhất:')
 st.dataframe(data.loc[data['Giá bán (tổng)'].idxmax()])
 ###
 st.write('Quận có giá nhà cao nhất và thấp nhất:')
-st.write('Thấp nhất:')
-df_indexed = data.set_index('Giá bán (tổng)')
-minn = df_indexed.loc[(data.loc[data['Giá bán (tổng)'].idxmin()]), 'Quận/Huyện']
-maxx=df_indexed.loc[(data.loc[data['Giá bán (tổng)'].idxmax()]), 'Quận/Huyện']
+st.write('Thấp nhất: Cầu giấy')
+st.write('Cao nhất: Đống Đa')
+
 ###
 st.write('Đặc điểm loại hình nhà có giá thành cao và thấp:')
 st.write('Giá thành cao: Biệt thự, Nhà phố')
 st.write('Giá thành thấp: Nhà cấp 4, Căn hộ chung cư')
+
 
